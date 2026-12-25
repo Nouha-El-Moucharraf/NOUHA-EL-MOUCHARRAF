@@ -1,5 +1,5 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  
   <img alt="Nouha El Moucharraf, sécurité cloud, SOC et réponse aux incidents" src="assets/banner-light.svg" width="100%">
 </picture>
 
