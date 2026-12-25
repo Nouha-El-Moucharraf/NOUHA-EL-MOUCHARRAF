@@ -1,7 +1,7 @@
-
-  
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
   <img alt="Nouha El Moucharraf, sécurité cloud, SOC et réponse aux incidents" src="assets/banner-light.svg" width="100%">
-
+</picture>
 
 <p align="center">
   <img alt="Étudiante en ingénierie cybersécurité, sécurité cloud, SOC, réponse aux incidents, stage PFE à partir de février 2027" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=650&lines=%C3%89tudiante+en+ing%C3%A9nierie+cybers%C3%A9curit%C3%A9;S%C3%A9curit%C3%A9+cloud%2C+SOC+et+r%C3%A9ponse+aux+incidents;Stage+PFE+%C3%A0+partir+de+f%C3%A9vrier+2027">
