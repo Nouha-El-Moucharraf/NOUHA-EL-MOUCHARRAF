@@ -4,7 +4,7 @@
 </picture>
 
 <p align="center">
-  <img alt="Étudiante en ingénierie cybersécurité, sécurité cloud, SOC, réponse aux incidents, stage PFE à partir de février 2027" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=650&lines=%C3%89tudiante+en+ing%C3%A9nierie+cybers%C3%A9curit%C3%A9;S%C3%A9curit%C3%A9+cloud%2C+SOC+et+r%C3%A9ponse+aux+incidents;Stage+PFE+%C3%A0+partir+de+f%C3%A9vrier+2027">
+  <img alt="Élève ingénieure en cybersécurité, sécurité cloud, SOC, réponse aux incidents, stage PFE à partir de février 2027" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=650&lines=%C3%89l%C3%A8ve+ing%C3%A9nieure+en+cybers%C3%A9curit%C3%A9;S%C3%A9curit%C3%A9+cloud%2C+SOC+et+r%C3%A9ponse+aux+incidents;Stage+PFE+%C3%A0+partir+de+f%C3%A9vrier+2027">
 </p>
 
 <p align="center">
@@ -14,41 +14,45 @@
 
 ## À propos
 
-Étudiante en 5ᵉ année d'ingénierie cybersécurité à l'EMSI Casablanca.
-Je travaille sur la sécurité cloud, la détection et la réponse aux incidents.
+Élève ingénieure en 5ᵉ année à l'EMSI Casablanca, en cybersécurité et infrastructures réseaux.
+Orientée sécurité cloud, détection et réponse aux incidents (SOC, Blue Team).
 
-🎯 **Je cherche un stage PFE de 6 mois avec pré-embauche, à partir de février 2027.**
+🎯 **Je cherche un stage PFE de 6 mois avec possibilité de pré-embauche, à partir de février 2027.**
 
 ## Stack
 
-**Systèmes et scripting**<br>
-<img alt="Linux, Docker, Python et Bash" src="https://skillicons.dev/icons?i=linux,docker,python,bash">
+<img alt="Linux, Kali Linux, Docker, Python, Bash et AWS" src="https://skillicons.dev/icons?i=linux,kali,docker,python,bash,aws">
 
-**SOC et réseau**<br>
-Wazuh · TheHive · Cortex · Shuffle · Suricata · Wireshark
+- **SOC et détection :** Wazuh · Suricata · TheHive · Cortex · Shuffle · MITRE ATT&CK · Atomic Red Team
+- **Forensique :** FTK Imager · KAPE · Autopsy · Registry Explorer · Timeline Explorer · SIFT
+- **Cloud :** AWS (IAM, S3, EC2, VPC, CloudTrail) · Prowler · ScoutSuite
+- **Réseaux :** TCP/IP · SR-MPLS · Wireshark · Nmap · GNS3 · EVE-NG · Zabbix
 
-**En cours d'apprentissage**<br>
-<img alt="AWS" src="https://skillicons.dev/icons?i=aws"><br>
-IAM · S3 · EC2 · VPC · Prowler · ScoutSuite · CloudTrail
+## Projets sur GitHub
+- [**SOC Lab**](https://github.com/Nouha-El-Moucharraf/SOC-LAB) : détection des incidents et réponse automatisée. *pfSense, Wazuh, Suricata, TheHive, Cortex, Shuffle*
+- [**Malware Scanner Pro**](https://github.com/Nouha-El-Moucharraf/Analyse-de-Malware) : analyse de fichiers suspects avec VirusTotal, quarantaine et rapports. Projet en équipe de trois. *Python, JavaScript, SQLite*
+- [**CloudTrail-Sentinel**](https://github.com/Nouha-El-Moucharraf/CloudTrail-Sentinel)
+- [**Smart Wallet**](https://github.com/Nouha-El-Moucharraf/Smart-wallet) : *TypeScript*
 
-## Projets
+## Autres travaux
 
-### [SOC-LAB](https://github.com/Nouha-El-Moucharraf/SOC-LAB)
-Laboratoire SOC pour s'exercer à la détection et à la réponse aux incidents.<br>
-**Technos :** Wazuh, Suricata, TheHive, Cortex, Shuffle
+- **Forensique numérique :** investigations Windows et Linux (systèmes de fichiers, RAM, traces système et réseau)
+- **Analyse de malwares :** analyse statique et dynamique en sandbox, extraction d'IoC, rapports orientés réponse à incident
+- **Audit cloud AWS :** permissions IAM, élévation de privilèges, configurations S3, EC2 et VPC
 
-### [CloudTrail-Sentinel](https://github.com/Nouha-El-Moucharraf/CloudTrail-Sentinel)
-Analyse des journaux AWS CloudTrail pour détecter des activités suspectes.<br>
-**Technos :** Python, Docker, AWS CloudTrail
+## Expériences
 
-### [Malware Scanner Pro](https://github.com/Nouha-El-Moucharraf/Analyse-de-Malware)
-Application de bureau pour analyser des fichiers suspects : analyse statique, VirusTotal, quarantaine et rapports.<br>
-**Technos :** Python, pywebview, JavaScript, SQLite, API VirusTotal
+**Stage Ingénieure SOC, FINACARDS** (juillet à août 2026)
+- Conception et déploiement d'un SOC hybride (VM et Docker)
+- Règles de détection Wazuh liées à PCI DSS et MITRE ATT&CK
+- Réponse automatisée : Wazuh → Shuffle → Cortex → TheHive → Slack
 
+**Stage Segment Routing MPLS et sécurité, Orange Maroc** (juillet à septembre 2025)
+- Architecture MPLS avec RSVP-TE, routage OSPF et BGP, protection du plan de contrôle
 
-## Expériences et certifications
+## Formation et certifications
 
-- **Stage PFA, fintech** (été 2026) : conception et déploiement d'un SOC
-- **Stage Orange Maroc** (été 2025) : Segment Routing MPLS et sécurité
-- **Oracle Cloud Infrastructure 2026 Certified Security Professional**
-- **Cisco CCNA 1**
+- Cycle ingénieur, Cybersécurité et Infrastructures Réseaux, EMSI (2025 à 2027)
+- Licence, Ingénierie des Systèmes Informatiques, IGA (2022 à 2025)
+- Oracle Cloud Infrastructure Certified Security Professional (2026)
+- Cisco CCNA 1
