@@ -33,11 +33,18 @@ IAM · S3 · EC2 · VPC · Prowler · ScoutSuite · CloudTrail
 
 ## Projets
 
+### [SOC-LAB](https://github.com/Nouha-El-Moucharraf/SOC-LAB)
+Laboratoire SOC pour s'exercer à la détection et à la réponse aux incidents.<br>
+**Technos :** Wazuh, Suricata, TheHive, Cortex, Shuffle
+
+### [CloudTrail-Sentinel](https://github.com/Nouha-El-Moucharraf/CloudTrail-Sentinel)
+Analyse des journaux AWS CloudTrail pour détecter des activités suspectes.<br>
+**Technos :** Python, Docker, AWS CloudTrail
+
 ### [Malware Scanner Pro](https://github.com/Nouha-El-Moucharraf/Analyse-de-Malware)
 Application de bureau pour analyser des fichiers suspects : analyse statique, VirusTotal, quarantaine et rapports.<br>
 **Technos :** Python, pywebview, JavaScript, SQLite, API VirusTotal
 
-### [Smart Wallet](https://github.com/Nouha-El-Moucharraf/Smart-wallet)
 
 ## Expériences et certifications
 
@@ -45,5 +52,3 @@ Application de bureau pour analyser des fichiers suspects : analyse statique, Vi
 - **Stage Orange Maroc** (été 2025) : Segment Routing MPLS et sécurité
 - **Oracle Cloud Infrastructure 2026 Certified Security Professional**
 - **Cisco CCNA 1**
-
-
