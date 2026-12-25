@@ -46,9 +46,4 @@ Application de bureau pour analyser des fichiers suspects : analyse statique, Vi
 - **Oracle Cloud Infrastructure 2026 Certified Security Professional**
 - **Cisco CCNA 1**
 
-## Statistiques GitHub
 
-<p align="center">
-  <img alt="Statistiques GitHub de Nouha" height="165" src="https://github-readme-stats.vercel.app/api?username=Nouha-El-Moucharraf&show_icons=true&locale=fr&hide_border=true&bg_color=00000000&title_color=2F81F7&icon_color=2F81F7&text_color=808080">
-  <img alt="Langages les plus utilisés par Nouha" height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nouha-El-Moucharraf&layout=compact&locale=fr&hide_border=true&bg_color=00000000&title_color=2F81F7&text_color=808080">
-</p>
